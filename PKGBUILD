@@ -125,7 +125,7 @@ sha256sums=('660ab903396da3b8fbcbf3a19cc14843ba50925aeb4a2ec9d7d0885cfa94d6a6'
             '6f60a697f75ca68cdcfa91c82f40d5975370ee1633b2b6b845c21578e3f83f14'
             'e69fbb3e10a989a8f30aba9c1f204994843bda9457fe985ef78210b97e2cf51c'
             '213e50f48b67feb4441078d50b0fd431df34323be15be97c55302d3fdac4483a'
-            'ee41bbda5048801998aeda6262ab61c6e3a1dbd5377a12a0e66c1c237e6c57af'
+            '655f38cfa50b273c77e70c254e1ab2968038b18dd482785b5db3bbc440b4462b'
             '11a96ffa21448ec4c63dd5c8d6795a1998d8e5cd5a689d91aea4d2bdd13fb06e'
             '4fc040a0656a0a524dd8ad090cd129fc5b6cb21adcc66be82080165789e8c13e'
             'b9e6339221efe03540ffb360c161d93604a1fc93a5a1c53e5e9849066f987d05'
@@ -359,7 +359,8 @@ prepare() {
   fi
 
   cd third_party/rust-toolchain/crubit/lib/third_party/crubit
-  #cargo fetch --locked --target host-tuple
+  [[ -d "$srcdir/cargo" ]] && return
+  cargo fetch --locked --target host-tuple
 }
 
 build() {
