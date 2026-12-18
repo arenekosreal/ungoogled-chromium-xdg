@@ -110,7 +110,6 @@ source=(https://commondatastorage.googleapis.com/chromium-browser-official/chrom
         chromium-159-libdrm-includes.patch
         enable-widevine-arm64.patch
 
-        # https://crbug.com/456218403
         chromium-145-fix-SYS_SECCOMP.patch
 
         # Fix issue about missing AVX functions
@@ -118,7 +117,6 @@ source=(https://commondatastorage.googleapis.com/chromium-browser-official/chrom
         chromium-150-revert-avx-flag-change.patch
 
         # Use system python3 instead of the hermetic cpython3 interpreter
-        # https://github.com/ungoogled-software/ungoogled-chromium/pull/3946
         chromium-153-hermetic-python.patch
 
         # third_party/iamf_tools includes vendored Opus via relative "include/opus.h"
@@ -128,7 +126,6 @@ source=(https://commondatastorage.googleapis.com/chromium-browser-official/chrom
 
         # Work around TypeScript becoming a build dependency: disable tsgo for the
         # WebUI and point devtools at the system tsc binary
-        # https://github.com/ungoogled-software/ungoogled-chromium/pull/3966
         chromium-157-typescript.patch
 
         # Allow libclang_rt.builtins from compiler-rt >= 16 to be used
@@ -142,7 +139,6 @@ source=(https://commondatastorage.googleapis.com/chromium-browser-official/chrom
         # runtime -- this allows signing into Chromium without baked-in values
         use-oauth2-client-switches-as-default.patch
 
-        # https://crbug.com/456677057
         glibc-2.42-baud-rate-fix.patch
 
         # You can now set '1' in the flag #omnibox-ui-max-autocomplete-matches to
